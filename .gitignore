@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+staticfiles/
+
+# Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+*neondb*.txt
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Data dumps
+*.json
+*.csv
+!package.json
+!package-lock.json
+!vercel.json
