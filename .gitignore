@@ -23,3 +23,9 @@ frontend/dist/
 !package.json
 !package-lock.json
 !vercel.json
+!mobile/app.json
+!mobile/eas.json
+!mobile/tsconfig.json
+!mobile/package.json
+!mobile/package-lock.json
+!mobile/assets/expo.icon/icon.json
